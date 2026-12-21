@@ -1,5 +1,3 @@
-<img width="436" height="292" alt="503003466-df14742e-bded-4ef7-b266-bebb4ef81f8a" src="https://github.com/user-attachments/assets/dc2d97d4-bbd0-4cf1-aa96-a0c4c4ec1e4e" />
-## Loops in Python: Palindrome Number Checker
 
 ## 🎯 Aim
 To write a Python program that checks whether a given number is a **palindrome** using loops.
